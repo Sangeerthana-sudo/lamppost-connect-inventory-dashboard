@@ -71,4 +71,4 @@ Query parameters · month-end occupancy DAX · time intelligence · one-to-one r
 ```
 
 ## Author
-Sangeerthana P · LinkedIn: _add your link_
+Sangeerthana P · LinkedIn: linkedin.com/in/sangeerthana-parayi-834917243
