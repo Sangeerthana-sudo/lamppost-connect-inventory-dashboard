@@ -58,7 +58,7 @@ Projected Revenue = [Revenue] * (1 + 'Rate Uplift %'[Rate Uplift % Value] / 100)
 Query parameters · month-end occupancy DAX · time intelligence · one-to-one relationships · what-if parameters · drill-through · custom tooltips
 
 ## How to open
-1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
+1. Install [Power BI Desktop](https://github.com/Sangeerthana-sudo/lamppost-connect-inventory-dashboard/blob/main/Lamppost_Dashboard.pbix) (free, Windows).
 2. Open `Project3_LampPost.pbix`.
 3. Change the `FolderPath` parameter (Home > Transform data > Edit parameters) to the `data/` folder on your computer.
 
@@ -71,4 +71,4 @@ Query parameters · month-end occupancy DAX · time intelligence · one-to-one r
 ```
 
 ## Author
-Kichu (Sangeerthana Parayi) · LinkedIn: _add your link_
+Sangeerthana P · LinkedIn: _add your link_
