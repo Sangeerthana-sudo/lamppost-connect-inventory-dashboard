@@ -6,7 +6,7 @@ An inventory and campaign dashboard for an outdoor advertising platform in Al Ai
 
 > **Data note:** The data is synthetic practice data generated for learning. It is not real company data.
 
-![Dashboard](https://github.com/Sangeerthana-sudo/lamppost-connect-inventory-dashboard/blob/main/Lampost_ss1.png)(https://github.com/Sangeerthana-sudo/lamppost-connect-inventory-dashboard/blob/main/Lamppost_ss2.png)()
+![Dashboard](https://github.com/Sangeerthana-sudo/lamppost-connect-inventory-dashboard/blob/main/Lampost_ss1.png)(https://github.com/Sangeerthana-sudo/lamppost-connect-inventory-dashboard/blob/main/Lamppost_ss2.png)(https://github.com/Sangeerthana-sudo/lamppost-connect-inventory-dashboard/blob/main/Lamppost_ss3.png)
 
 ## Business questions
 1. What share of the 60 sites is booked at each month end?
